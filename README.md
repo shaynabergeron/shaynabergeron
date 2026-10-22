@@ -1,104 +1,48 @@
-# Hi, I'm Shayna 👋
+<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:1d2b45,100:f5a623&text=Hi,%20I'm%20Shayna&fontColor=ffffff&fontSize=60&fontAlignY=38&animation=fadeIn" width="100%" alt="Hi, I'm Shayna" />
 
-💻 **Software Developer | UI/UX Enthusiast | Aspiring Software Architect**
+<div align="center">
 
-🔭 I’m currently building accessible, user-focused web applications with **React, TypeScript, .NET/C#, Eleventy, CloudCannon, and Azure**.<br>
-🌱 I’m expanding my knowledge of **software architecture, cloud infrastructure, system design, AWS, Terraform, and scalable application development**.<br>
-🛠️ I enjoy working across **frontend development, APIs, UI/UX, accessibility, and developer-focused tooling**.<br>
-🎯 My long-term goal is to help design and lead scalable software systems from architecture through implementation.<br>
-💬 Ask me about **web development, cloud, accessibility, APIs, or software architecture!**
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1200&color=4FD1C5&center=true&vCenter=true&width=700&lines=Software+Developer;UI%2FUX+Enthusiast;Aspiring+Software+Architect;Building+accessible+web+apps" alt="Typing animation" />
 
----
+<!-- Optional GIF: paste any GIF link from giphy.com or tenor.com -->
+<!-- <img src="YOUR_GIF_URL" width="280" alt="Fun GIF" /> -->
+
+</div>
+
+## 👩‍💻 About Me
+
+- 🔭 Building accessible, user-focused web apps with **React, TypeScript, .NET/C#, Eleventy, CloudCannon, and Azure**
+- 🌱 Learning **software architecture, cloud infrastructure, system design, AWS, and Terraform**
+- 🛠️ Enjoying **frontend, APIs, UI/UX, accessibility, and developer tooling**
+- 🎯 Goal: design and lead scalable software systems from architecture through implementation
+- 💬 Ask me about **web development, cloud, accessibility, APIs, or software architecture!**
+
+## 🧰 Tech Stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=react,ts,js,html,css,cs,dotnet,azure,aws,terraform,figma,git,github,vscode&perline=7" alt="Tech stack icons" />
+</p>
+
+## 📊 GitHub Analytics
+
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=shaynabergeron&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=4fd1c5&icon_color=f5a623" alt="GitHub stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shaynabergeron&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=4fd1c5" alt="Top languages" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=shaynabergeron&theme=tokyonight&hide_border=true&background=0d1117&ring=f5a623&fire=f5a623&currStreakLabel=f5a623" alt="GitHub streak" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=shaynabergeron&theme=tokyo-night&hide_border=true&bg_color=0d1117&color=4fd1c5&line=f5a623&point=ffffff" alt="Contribution activity graph" />
+</p>
 
 ## 🌐 Connect With Me
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/shaynabergeron1)
-
----
-
-## 🚀 What I'm Focused On
-
-- 🏗️ Software Architecture & System Design
-- ☁️ Cloud Development with Azure & AWS
-- ⚛️ React & TypeScript Applications
-- 🔷 C# / .NET APIs & Backend Development
-- ♿ Accessible & Inclusive Web Experiences
-- 🧩 Reusable Components & Design Systems
-- ⚙️ CI/CD, Automation & Developer Experience
-
----
-
-## 💻 Tech Stack
-
-### Languages
-
-![C#](https://img.shields.io/badge/C%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-![HTML5](https://img.shields.io/badge/HTML5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![C++](https://img.shields.io/badge/C++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![Java](https://img.shields.io/badge/Java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
-![Kotlin](https://img.shields.io/badge/Kotlin-%230095D5.svg?style=for-the-badge&logo=kotlin&logoColor=white)
-
-### Frameworks & Libraries
-
-![.NET](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white)
-![React](https://img.shields.io/badge/React-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![React Native](https://img.shields.io/badge/React_Native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![Redux](https://img.shields.io/badge/Redux-%23593d88.svg?style=for-the-badge&logo=redux&logoColor=white)
-![NodeJS](https://img.shields.io/badge/Node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
-![Eleventy](https://img.shields.io/badge/Eleventy-000000?style=for-the-badge&logo=eleventy&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-%23563D7C.svg?style=for-the-badge&logo=bootstrap&logoColor=white)
-![MUI](https://img.shields.io/badge/MUI-%230081CB.svg?style=for-the-badge&logo=mui&logoColor=white)
-![SASS](https://img.shields.io/badge/SASS-hotpink.svg?style=for-the-badge&logo=sass&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/TailwindCSS-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![jQuery](https://img.shields.io/badge/jQuery-%230769AD.svg?style=for-the-badge&logo=jquery&logoColor=white)
-![Spring](https://img.shields.io/badge/Spring-%236DB33F.svg?style=for-the-badge&logo=spring&logoColor=white)
-![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=flutter&logoColor=white)
-
-### Cloud & DevOps
-
-![Azure](https://img.shields.io/badge/Microsoft_Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazonwebservices&logoColor=white)
-![Terraform](https://img.shields.io/badge/Terraform-844FBA?style=for-the-badge&logo=terraform&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-
-### Databases & Services
-
-![Postgres](https://img.shields.io/badge/PostgreSQL-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-%2300f.svg?style=for-the-badge&logo=mysql&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-%23039BE5.svg?style=for-the-badge&logo=firebase)
-
----
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <img
-    src="https://streak-stats.demolab.com?user=shaynabergeron&theme=tokyonight&hide_border=true"
-    alt="Shayna's GitHub Streak"
-  />
+<p>
+  <a href="YOUR_LINKEDIN_URL"><img src="https://img.shields.io/badge/LinkedIn-2d6cb5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="YOUR_PORTFOLIO_URL"><img src="https://img.shields.io/badge/Portfolio-f5a623?style=for-the-badge&logo=firefox&logoColor=black" alt="Portfolio" /></a>
 </p>
 
----
-
-## 🧭 Where I'm Headed
-
-I'm working toward becoming a **Software / Developer Platform Architect**, combining hands-on development experience with **system design, cloud infrastructure, application architecture, and technical leadership**.
-
-I’m especially interested in understanding not just **how to build software**, but **why a particular architecture, technology, or design decision makes sense**.
-
----
-
-## 🎯 Current Goals
-
-- 🏗️ Grow deeper into **software architecture and system design**
-- ☁️ Continue learning **AWS, Azure, and cloud architecture**
-- ⚙️ Build more projects using **Terraform and Infrastructure as Code**
-- 🔷 Strengthen my **C# / .NET backend development** skills
-- 🔌 Build more production-style APIs and distributed applications
-- 🧠 Learn more about **microservices, distributed systems, and scalable architecture**
-- 📚 Continue developing the skills needed to move into a **Software Architect** role
+<img src="https://capsule-render.vercel.app/api?type=waving&height=100&color=0:f5a623,100:1d2b45&section=footer" width="100%" alt="" />
