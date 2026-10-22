@@ -14,7 +14,7 @@
 - 🔭 Building accessible, user-focused web apps with **React, TypeScript, .NET/C#, Eleventy, CloudCannon, and Azure**
 - 🌱 Learning **software architecture, cloud infrastructure, system design, AWS, and Terraform**
 - 🛠️ Enjoying **frontend, APIs, UI/UX, accessibility, and developer tooling**
-- 🎯 Goal: design and lead scalable software systems from architecture through implementation
+- 🎯 Goal: Design and lead scalable software systems from architecture through implementation
 - 💬 Ask me about **web development, cloud, accessibility, APIs, or software architecture!**
 
 ## 🧰 Tech Stack
@@ -34,15 +34,11 @@
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=shaynabergeron&theme=tokyonight&hide_border=true&background=0d1117&ring=f5a623&fire=f5a623&currStreakLabel=f5a623" alt="GitHub streak" />
 </p>
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=shaynabergeron&theme=tokyo-night&hide_border=true&bg_color=0d1117&color=4fd1c5&line=f5a623&point=ffffff" alt="Contribution activity graph" />
-</p>
-
 ## 🌐 Connect With Me
 
 <p>
-  <a href="YOUR_LINKEDIN_URL"><img src="https://img.shields.io/badge/LinkedIn-2d6cb5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="YOUR_PORTFOLIO_URL"><img src="https://img.shields.io/badge/Portfolio-f5a623?style=for-the-badge&logo=firefox&logoColor=black" alt="Portfolio" /></a>
+  <a href="[YOUR_LINKEDIN_URL](https://www.linkedin.com/in/shaynabergeron1"><img src="https://img.shields.io/badge/LinkedIn-2d6cb5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://shayna-bergeron-portfolio.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-f5a623?style=for-the-badge&logo=firefox&logoColor=black" alt="Portfolio" /></a>
 </p>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=100&color=0:f5a623,100:1d2b45&section=footer" width="100%" alt="" />
