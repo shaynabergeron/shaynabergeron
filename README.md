@@ -37,7 +37,7 @@
 ## 🌐 Connect With Me
 
 <p>
-  <a href="[YOUR_LINKEDIN_URL](https://www.linkedin.com/in/shaynabergeron1"><img src="https://img.shields.io/badge/LinkedIn-2d6cb5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/shaynabergeron1"><img src="https://img.shields.io/badge/LinkedIn-2d6cb5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://shayna-bergeron-portfolio.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-f5a623?style=for-the-badge&logo=firefox&logoColor=black" alt="Portfolio" /></a>
 </p>
 
