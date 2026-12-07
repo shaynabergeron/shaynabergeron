@@ -24,11 +24,12 @@
 </p>
 
 ## 📊 GitHub Analytics
-
+<!--
 <p align="center">
   <img height="170" src="https://github-readme-stats.vercel.app/api?username=shaynabergeron&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=4fd1c5&icon_color=f5a623" alt="GitHub stats" />
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shaynabergeron&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=4fd1c5" alt="Top languages" />
 </p>
+-->
 
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=shaynabergeron&theme=tokyonight&hide_border=true&background=0d1117&ring=f5a623&fire=f5a623&currStreakLabel=f5a623" alt="GitHub streak" />
